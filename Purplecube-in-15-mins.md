@@ -1,1 +1,1 @@
-a
+[Purplecube Confluence URL](https://support.purplecube.ai/docs/purplecube/latest/overview/purplecube-in-15-mins)
