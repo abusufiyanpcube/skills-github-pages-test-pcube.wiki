@@ -7,16 +7,10 @@
 
 ## 📘 Guides & Documentation
 
-|--------|-------------|
+
 |[🛠 **Purplecube Guide**](docs/guide.md)|_Learn about architecture, installation, and usage of PurpleCube._|
+|[👩‍💼 **Purplecube Manager Guide**](manager-guide.md) | Explore the setup and use of PurpleCube Manager. _Find out the details about PurpleCube Manager’s architecture, installation and usage._ |
 |--------|-------------|
-
-
-- [**Purplecube Guide**](docs/guide.md)  
-  _Find out the details about PurpleCube's architecture, installation and usage._
-
-- [**Purplecube Manager Guide**](manager-guide.md)  
-  _Find out the details about PurpleCube Manager’s architecture, installation and usage._
 
 ---
 
