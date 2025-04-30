@@ -10,9 +10,9 @@ What information would you like to see?
 
 </td> <td width="100%" valign="top">
 
-[**Architecture**](Architecture)
+[🏗️ **Architecture**](Architecture)
 
-[**User Guide**](User-Guide)
+[(https://img.icons8.com/ios-filled/50/user-manual.png) **User Guide**](User-Guide)
 
 </td> </tr> </table>
 
