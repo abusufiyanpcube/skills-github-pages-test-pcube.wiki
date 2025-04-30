@@ -1,6 +1,9 @@
 What information would you like to see?
 
-<table style="width:100%; border-collapse: separate; border-spacing: 20px;"> <tr> <td width="100%" valign="top" style="padding-right: 40px;">
+<table style="width:100%; border-collapse: separate; border-spacing: 20px;"> 
+<tr> 
+<td style="vertical-align: top; width: 50%;">
+
 
 [📘 **Overview**](Overview)<br>
 
@@ -8,7 +11,8 @@ What information would you like to see?
 
 [☁️ **High Availability Guide**](High-Availability-Guide)<br>
 
-</td> <td width="200%" valign="top" style="padding-right: 40px;">
+</td>
+<td width="200%" valign="top" style="padding-right: 40px;">
 
 [🏗️ **Architecture**](Architecture)<br>
 
