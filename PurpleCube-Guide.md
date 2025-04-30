@@ -2,15 +2,15 @@ What information would you like to see?
 
 <table> <tr> <td width="100%" valign="top" style="padding-right: 40px;">
 
-[📘 **Overview**](Overview)
+[📘 **Overview**](Overview)<br>
 
-[🛠️ **Installation Guide**](Installation-Guide)
+[🛠️ **Installation Guide**](Installation-Guide)<br>
 
-[☁️ **High Availability Guide**](High-Availability-Guide)
+[☁️ **High Availability Guide**](High-Availability-Guide)<br>
 
 </td> <td width="100%" valign="top" style="padding-right: 40px;">
 
-[🏗️ **Architecture**](Architecture)
+[🏗️ **Architecture**](Architecture)<br>
 
 [🧑‍💻 **User Guide**](User-Guide)
 
