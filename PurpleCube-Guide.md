@@ -8,7 +8,7 @@ What information would you like to see?
 
 [☁️ **High Availability Guide**](High-Availability-Guide)<br>
 
-</td> <td width="100%" valign="top" style="padding-right: 40px;">
+</td> <td width="200%" valign="top" style="padding-right: 40px;">
 
 [🏗️ **Architecture**](Architecture)<br>
 
