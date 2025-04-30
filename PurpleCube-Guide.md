@@ -1,6 +1,6 @@
 What information would you like to see?
 
-<table> <tr> <td width="50%" valign="top">
+<table> <tr> <td width="100%" valign="top">
 
 [**Overview**](Overview)
 
