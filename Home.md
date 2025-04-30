@@ -9,7 +9,7 @@
 
 | Section | Description |
 |--------|-------------|
-| - [🛠 **Purplecube Guide**](docs/guide.md) | _Find out the details about PurpleCube's architecture, installation and usage._
+| - [🛠 **Purplecube Guide**](docs/guide.md) | _Find out the details about PurpleCube's architecture, installation and usage._ <br>
 Learn about architecture, installation, and usage of PurpleCube. |
 | [👩‍💼 Manager Guide](Manager-Guide) | Explore the setup and use of PurpleCube Manager. |
 
