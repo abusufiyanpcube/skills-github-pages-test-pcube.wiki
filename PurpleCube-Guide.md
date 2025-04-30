@@ -1,6 +1,6 @@
 What information would you like to see?
 
-<table> <tr> <td width="100%" valign="top" style="padding-right: 40px;">
+<table style="width:100%; border-collapse: separate; border-spacing: 20px;"> <tr> <td width="100%" valign="top" style="padding-right: 40px;">
 
 [📘 **Overview**](Overview)<br>
 
