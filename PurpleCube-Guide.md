@@ -1,5 +1,19 @@
-test PurpleCube Guide
+Purplecube Guide
+<table> <tr> <td width="50%" valign="top">
+Overview
+Overview
 
-[Go to Setup Guide](Setup-Guide)
+Installation Guide
+Installation Guide
 
-[Visit Manager Help](Manager-Help)
+High Availability Guide
+High Availability Guide
+
+</td> <td width="50%" valign="top">
+Architecture
+Architecture
+
+User Guide
+User Guide
+
+</td> </tr> </table>
