@@ -1,6 +1,6 @@
 **ETL Technology – Overview**
 <br>[ETL (Extract-Transform-Load)](https://purplecube.ai/what-is-etl) is a process of extracting, cleaning, transforming and loading of data from a single or different sources to a destination.
-ETL reads the data from a database and Extracts it to the ETL Server, Transforms the data on the ETL Server using the ETL tool’s provided functions, and then Loads it into another database. Each ETL process, end to end must be coded based on the transformations, extract, and load targets, and are handled exclusively by the ETL server engine at the time of the execution.
+ETL reads the data from a database and **Extracts** it to the ETL Server, **Transforms** the data on the ETL Server using the ETL tool’s provided functions, and then **Loads** it into another database. Each ETL process, end to end must be coded based on the transformations, extract, and load targets, and are handled exclusively by the ETL server engine at the time of the execution.
 
 The major drawbacks or limitations of ETL technology are- 
 
