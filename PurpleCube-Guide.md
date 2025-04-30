@@ -1,4 +1,3 @@
-Purplecube Guide
 <table> <tr> <td width="50%" valign="top">
 Overview
 Overview
