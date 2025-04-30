@@ -12,7 +12,7 @@ What information would you like to see?
 
 [🏗️ **Architecture**](Architecture)
 
-[(https://img.icons8.com/ios-filled/50/user-manual.png) **User Guide**](User-Guide)
+[🧑‍💻 **User Guide**](User-Guide)
 
 </td> </tr> </table>
 
