@@ -10,7 +10,6 @@ What information would you like to see?
 
 - [🛠️ **Installation Guide**](Installation-Guide)<br>
     Step-by-step guide to set up Purplecube on your infrastructure.
-</td>
 
 - [☁️ **High Availability Guide**](High-Availability-Guide)<br>
     Guidelines for HA deployments and failover configurations.
