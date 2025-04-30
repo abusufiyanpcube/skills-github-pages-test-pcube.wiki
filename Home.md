@@ -15,11 +15,11 @@
 
 ## 🎬 Learning Resources
 
-- [**Tutorial Videos**](videos.md)  
-  _Access the library of PurpleCube tutorial videos._
-
+|- [**Tutorial Videos**](videos.md)  
+  _Access the library of PurpleCube tutorial videos._|
 - [**Release Notes**](https://support.purplecube.ai/docs/release-notes)  
-  _New features, enhancements and fixes._
+  _New features, enhancements and fixes._|
+|:--------|:--------|
 
 ---
 
