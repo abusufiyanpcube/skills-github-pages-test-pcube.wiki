@@ -2,8 +2,7 @@ What information would you like to see?
 
 <table style="width:100%; border-collapse: separate; border-spacing: 20px;"> 
 <tr> 
-<td style="vertical-align: top; width: 100%;">
-
+<td width="100%" valign="top" style="padding-right: 40px;">
 
 [📘 **Overview**](Overview)<br>
 
