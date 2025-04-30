@@ -1,6 +1,6 @@
 Purplecube's unique modular architecture was developed with a focus on the **Five Principles of Modern Data Integration**.
 
-![Image](https://github.com/abusufiyanpcube/skills-github-pages-test-pcube/issues/2#issue-3030873121)
+![image](https://github.com/abusufiyanpcube/skills-github-pages-test-pcube/issues/2#issue-3030873121)
 
 1. **Move data point-to-point**
 Purplecube's modular approach offers immense scalability that seamlessly transfers data across on-premises, cloud, and multi-cloud environments. Moving the data point-to-point removes bottlenecks and transfers data across regions, data centers, and firewalls.
