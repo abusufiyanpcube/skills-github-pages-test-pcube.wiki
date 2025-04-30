@@ -8,7 +8,7 @@ What information would you like to see?
 
 [**High Availability Guide**](High-Availability-Guide)
 
-</td> <td width="50%" valign="top">
+</td> <td width="100%" valign="top">
 
 [**Architecture**](Architecture)
 
