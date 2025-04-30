@@ -5,7 +5,8 @@
 
 ---
 
-| ## 📘 Guides & Documentation | Description |
+## 📘 Guides & Documentation
+
 |--------|-------------|
 |[🛠 **Purplecube Guide**](docs/guide.md)|_Learn about architecture, installation, and usage of PurpleCube._|
 
