@@ -1,6 +1,6 @@
 What information would you like to see?
 
-<table> <tr> <td width="100%" valign="top">
+<table> <tr> <td width="100%" valign="top" style="padding-right: 40px;">
 
 [📘 **Overview**](Overview)
 
@@ -8,7 +8,7 @@ What information would you like to see?
 
 [☁️ **High Availability Guide**](High-Availability-Guide)
 
-</td> <td width="100%" valign="top">
+</td> <td width="100%" valign="top" style="padding-right: 40px;">
 
 [🏗️ **Architecture**](Architecture)
 
