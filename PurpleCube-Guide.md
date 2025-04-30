@@ -12,11 +12,8 @@ What information would you like to see?
     Step-by-step guide to set up Purplecube on your infrastructure.
 </td>
 
-<td width="50%" valign="top" style="padding-left: 40px;">
-
 - [☁️ **High Availability Guide**](High-Availability-Guide)<br>
     Guidelines for HA deployments and failover configurations.
-</td>
 
 <td width="50%" valign="top" style="padding-right: 40px;">
 
