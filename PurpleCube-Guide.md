@@ -4,7 +4,8 @@ What information would you like to see?
 <tr> 
 <td width="100%" valign="top" style="padding-right: 40px;">
 
-[📘 **Overview**](Overview)<br>
+- [📘 **Overview**](Overview)<br>
+    Learn what Purplecube is and what problems it solves.
 
 [🛠️ **Installation Guide**](Installation-Guide)<br>
 
