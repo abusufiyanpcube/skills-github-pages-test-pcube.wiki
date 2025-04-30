@@ -1,1 +1,11 @@
-a
+How Purplecube helps
+Lightweight footprint - Purplecube is available as a ready-to-deploy, easy to install data integration application that is pre-configured with the necessary components to ease and speed deployment. It is lightweight, doesn’t require special hardware or software to provide an install base, and easily integrates with most of the platforms and security methods already deployed in a computing environment. 
+Easy to use browser-based Graphical User Interface - Access to the application is browser-based. There is no additional software required on the desktop.
+Modular approach -  Purplecube's unique modular architecture allows for unlimited scalability and ensures optimal performance, transformations, and the secure movement of data via an encrypted socket layer transfer.
+Purpose built for ELT - Purplecube's approach involves 100% in-database processing, which takes full advantage of the power of the processing engine and reduces data latency from hours to minutes. 
+Point-to-Point data orchestration - Purplecube requires no intermediate data processing infrastructure.
+Single unified product - There is no need for multiple products, regardless of whether your data is based in an On-prem, Cloud, or Hybrid environment.
+Multi-team support - Purplecube supports a multi-team developer environment and provides interactive design and data view capabilities. The user-friendly interface integrates with Enterprise LDAP/Active directory to manage users and supports SSL log on. 
+Maintains data lineage - Purplecube captures all of the technical metadata, providing complete source to target data lineage, which allows for efficient impact analysis and forward and backward object dependencies.
+Portability - Purplecube handles both the rapid change of data and platforms using a unique approach of managing the design level metadata in a platform agnostic format. This enables designs to be seamlessly ported into any execution platform language.
+Reduced cost - By exposing the native functions, code generation, and optimization at the design level, Purplecube speeds up the development lifecyscle, which reduces costs and shortens the time to value.
