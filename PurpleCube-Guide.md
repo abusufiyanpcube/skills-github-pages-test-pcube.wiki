@@ -12,6 +12,6 @@ What information would you like to see?
 
 [**Architecture**](Architecture)
 
-[**User Guide**](User Guide)
+[**User Guide**](User-Guide)
 
 </td> </tr> </table>
