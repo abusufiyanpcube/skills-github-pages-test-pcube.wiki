@@ -6,7 +6,7 @@ What information would you like to see?
 
 [**Installation Guide**](Installation-Guide)
 
-[**High Availability Guide**] (High-Availability-Guide)
+[**High Availability Guide**](High-Availability-Guide)
 
 </td> <td width="50%" valign="top">
 
