@@ -2,7 +2,7 @@ What information would you like to see?
 
 <table style="width:100%; border-collapse: separate; border-spacing: 20px;"> 
 <tr> 
-<td width="100%" valign="top" style="padding-right: 40px;">
+<td width="50%" valign="top" style="padding-right: 40px;">
 
 - [📘 **Overview**](Overview)<br>
     Learn what Purplecube is and what problems it solves.
