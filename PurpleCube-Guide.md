@@ -1,3 +1,4 @@
+<div class="grid cards" markdown>
 What information would you like to see?
 
 <table> 
@@ -25,24 +26,4 @@ What information would you like to see?
 </td> </tr> </table>
 
 
-
-# Purplecube Guide
-
-<div class="grid cards" markdown>
-
--   **[Overview](overview.md)**  
-    Learn what Purplecube is and what problems it solves.
-
--   **[Installation Guide](installation.md)**  
-    Step-by-step guide to set up Purplecube on your infrastructure.
-
--   **[High Availability Guide](high-availability.md)**  
-    Guidelines for HA deployments and failover configurations.
-
-
--   **[Architecture](architecture.md)**  
-    Understand the technical blueprint and how components interact.
-
--   **[User Guide](user-guide.md)**  
-    Learn how to use Purplecube features day-to-day.
 </div>
