@@ -1,6 +1,6 @@
 What information would you like to see?
 
-<table style="width:100%; border-collapse: separate; border-spacing: 20px;"> 
+<table> 
 <tr> 
 <td width="50%" valign="top" style="padding-right: 40px;">
 
@@ -19,7 +19,7 @@ What information would you like to see?
 - [🏗️ **Architecture**](Architecture)<br>
     Understand the technical blueprint and how components interact.
 
--[🧑‍💻 **User Guide**](User-Guide)
+- [🧑‍💻 **User Guide**](User-Guide)
     Learn how to use Purplecube features day-to-day.
 
 </td> </tr> </table>
