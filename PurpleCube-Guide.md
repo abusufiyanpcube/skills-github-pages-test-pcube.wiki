@@ -14,7 +14,7 @@ What information would you like to see?
     Guidelines for HA deployments and failover configurations.
 
 </td>
-<td width="200%" valign="top" style="padding-right: 40px;">
+<td width="50%" valign="top" style="padding-right: 40px;">
 
 - [🏗️ **Architecture**](Architecture)<br>
     Understand the technical blueprint and how components interact.
