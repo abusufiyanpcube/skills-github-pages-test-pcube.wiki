@@ -1,7 +1,7 @@
 What information would you like to see?
 
 <table> <tr> <td width="50%" valign="top">
-[Overview] (Overview)
+[**Overview**](Overview)
 
 [Installation Guide] (Installation-Guide)
 
