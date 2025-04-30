@@ -15,7 +15,7 @@
 
 ## 🎬 Learning Resources
 
-| - [**Tutorial Videos**](videos.md)<br>_Access the library of PurpleCube tutorial videos._| - [**Release Notes**](https://support.purplecube.ai/docs/release-notes)  <br> _New features, enhancements and fixes._|
+|- [**Tutorial Videos**](videos.md)<br>_Access the library of PurpleCube tutorial videos._|- [**Release Notes**](https://support.purplecube.ai/docs/release-notes)  <br> _New features, enhancements and fixes._|
 |:--------|:--------|
 
 ---
