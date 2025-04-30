@@ -1,31 +1,18 @@
-# ETL and ELT Overview
+**ETL Technology – Overview**
+[ETL (Extract-Transform-Load)](https://purplecube.ai/what-is-etl) is a process of extracting, cleaning, transforming and loading of data from a single or different sources to a destination.
+ETL reads the data from a database and Extracts it to the ETL Server, Transforms the data on the ETL Server using the ETL tool’s provided functions, and then Loads it into another database. Each ETL process, end to end must be coded based on the transformations, extract, and load targets, and are handled exclusively by the ETL server engine at the time of the execution.
 
-## What is ETL?
+The major drawbacks or limitations of ETL technology are- 
 
-**ETL (Extract, Transform, Load)** is a traditional data integration process involving:
+*** Data needs to be inside the ETL server for processing:** Intermediary back and forth of data movement between data repository and ETL server creates I/O bottlenecks and this approach cannot scale to work with big data.
+*** Transformation functions are limited to the available ETL functions within the tool:** In today’s data landscape, many different processing engines provide unique functions which can be natively leveraged within that respective platform. With an ETL tool, one is confined to the functions available in the tool.
+*** Brittle Architecture:** A centralized ETL server architecture acts as a host for all data movement and processing, making it impossible to scale for modern data architectures where data can be located anywhere - on-premises, external, or in the cloud.
+*** Lack of Metadata:** ETL tools provide fragmented approach where the code can be pushed down in a non-integrated manner to the processing platform but create further issues related to optimization and visibility.
+*** Making changes for adapting new technologies requires re-engineering and rework:** Due to its monolithic approach, any changes to the underlying platform requires complete re-engineering and changing the code base to work with different platforms.
 
-1. **Extract**: Retrieving data from various sources.  
-2. **Transform**: Cleaning and converting data into a suitable format.  
-3. **Load**: Storing the transformed data into a target system, such as a data warehouse.
+**Evolution of ELT**
+Data volumes and the complexity of the various sources, file types, and platforms, have changed the data integration landscape. In addition, business and other data consumers constantly require increased access to the data for analyses. Traditional ETL solutions simply cannot scale to meet the requirements of complex multi-platform data environments.  The challenge is to provide a solution that quickly integrates with limited resources and at a very low cost. The concept of moving data from where it is stored (Extract) to where it is manipulated (Transform) to, ultimately, where it is needed to provide insight (Load) to the business has changed because the of the timing requirement and the sheer volume of data to be processed. 
 
-This approach is effective for handling structured data and is widely used in data warehousing.
+The emergence and subsequent popularity of Massively Parallel Processing (MPP) platforms like Netezza and Teradata changed the outlook towards databases and hence ETL. RDBMSs are no longer treated as just data storage and retrieval units but are also regarded as powerful data processing platforms. In order to leverage the power of the processing platform, the way we performed the transformations need to change. It no longer made sense to perform the transformations at the ETL server level. Rather, the preferred method of manipulating the data was to load the data into the chosen processing engine and perform the transformations inside the engine itself.
 
-## What is ELT?
-
-**ELT (Extract, Load, Transform)** reverses the transformation and loading steps:
-
-1. **Extract**: Retrieving data from various sources.  
-2. **Load**: Storing raw data directly into the target system.  
-3. **Transform**: Processing and transforming data within the target system itself.
-
-ELT leverages the processing power of modern data platforms, allowing for more scalable and efficient data transformations.
-
-## PurpleCube's Approach
-
-PurpleCube is designed with a focus on **ELT**, utilizing in-database processing to maximize performance and scalability.  
-This approach reduces data movement and takes full advantage of the processing capabilities of the target system.
-
----
-
-_For more detailed information, visit the official PurpleCube documentation:_  
-[https://support.purplecube.ai/docs/purplecube/latest/overview/etl-and-elt](https://support.purplecube.ai/docs/purplecube/latest/overview/etl-and-elt)
+**Purplecube's** approach to ELT takes the concept a step further by introducing the processing engine's native functions, code generation, and native optimization to the developer at the design phase. By doing so, the developer is not required to be an expert on the chosen processing platform, which speeds up the development life cycle and shortens the time to value.
