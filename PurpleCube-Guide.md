@@ -1,9 +1,9 @@
-<table> <tr> <td width="50%" valign="top">
-Overview
-Overview
+What information would you like to see?
 
-Installation Guide
-Installation Guide
+<table> <tr> <td width="50%" valign="top">
+[Overview] (Overview)
+
+[Installation Guide] (Installation-Guide)
 
 High Availability Guide
 High Availability Guide
