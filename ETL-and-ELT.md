@@ -4,9 +4,9 @@ ETL reads the data from a database and Extracts it to the ETL Server, Transforms
 
 The major drawbacks or limitations of ETL technology are- 
 
-*** Data needs to be inside the ETL server for processing:** Intermediary back and forth of data movement between data repository and ETL server creates I/O bottlenecks and this approach cannot scale to work with big data.
-*** Transformation functions are limited to the available ETL functions within the tool:** In today’s data landscape, many different processing engines provide unique functions which can be natively leveraged within that respective platform. With an ETL tool, one is confined to the functions available in the tool.
-*** Brittle Architecture:** A centralized ETL server architecture acts as a host for all data movement and processing, making it impossible to scale for modern data architectures where data can be located anywhere - on-premises, external, or in the cloud.
+* **Data needs to be inside the ETL server for processing:** Intermediary back and forth of data movement between data repository and ETL server creates I/O bottlenecks and this approach cannot scale to work with big data.
+* **Transformation functions are limited to the available ETL functions within the tool:** In today’s data landscape, many different processing engines provide unique functions which can be natively leveraged within that respective platform. With an ETL tool, one is confined to the functions available in the tool.
+* ** Brittle Architecture:** A centralized ETL server architecture acts as a host for all data movement and processing, making it impossible to scale for modern data architectures where data can be located anywhere - on-premises, external, or in the cloud.
 *** Lack of Metadata:** ETL tools provide fragmented approach where the code can be pushed down in a non-integrated manner to the processing platform but create further issues related to optimization and visibility.
 *** Making changes for adapting new technologies requires re-engineering and rework:** Due to its monolithic approach, any changes to the underlying platform requires complete re-engineering and changing the code base to work with different platforms.
 
